@@ -567,13 +567,6 @@
       GBP: 'en-GB'
     };
 
-    const SAMPLE_DATA = [
-      { id: '1', title: 'Frontend Sprint Retainer', amount: 1850000, type: 'income', category: 'Salary & Freelance', date: new Date().toISOString().slice(0, 10) },
-      { id: '2', title: 'Apartment Rent & Utilities', amount: 450000, type: 'expense', category: 'Housing & Bills', date: new Date().toISOString().slice(0, 10) },
-      { id: '3', title: 'Weekly Groceries & Market', amount: 145000, type: 'expense', category: 'Food & Dining', date: new Date().toISOString().slice(0, 10) },
-      { id: '4', title: 'Commute & Intercity Transit', amount: 65000, type: 'expense', category: 'Transport', date: new Date().toISOString().slice(0, 10) }
-    ];
-
     let transactions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
     let currentCurrency = localStorage.getItem(CURRENCY_KEY) || 'TZS';
     let editingId = null;
