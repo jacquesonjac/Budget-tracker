@@ -574,7 +574,7 @@
       { id: '4', title: 'Commute & Intercity Transit', amount: 65000, type: 'expense', category: 'Transport', date: new Date().toISOString().slice(0, 10) }
     ];
 
-    let transactions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || SAMPLE_DATA;
+    let transactions = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
     let currentCurrency = localStorage.getItem(CURRENCY_KEY) || 'TZS';
     let editingId = null;
 
